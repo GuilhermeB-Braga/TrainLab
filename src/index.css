@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-poppins: 'Poppins', ui-sans-serif, system-ui, sans-serif;
+  --color-bg-dark: hsl(245, 16%, 6%);
+  --color-bg: hsl(245, 16%, 11%);
+  --color-bg-light: hsl(245, 16%, 16%);
+
+  --color-text-main: hsl(0, 0%, 96%);
+  --color-text-muted: hsl(0, 0%, 69%);
+
+  --color-primary: hsl(263, 100%, 50%);
+  --color-primary-hover: hsl(263, 100%, 20%);
+  --color-secondary: hsl(86, 100%, 50%);
+  --color-secondary-hover: hsl(86, 100%, 20%);
+}
+
+@layer base {
+  body {
+    @apply bg-bg text-text-main antialiased;
+    font-family: var(--font-poppins);
+  }
+
+  * {
+    @apply transition-all duration-300 ease-in-out;
+  }
+}
