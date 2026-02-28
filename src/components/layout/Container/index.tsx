@@ -8,8 +8,7 @@ export default function Container({ children }: ContainerProps) {
   return (
     <main
       className={`
-        p-5 min-h-screen w-full flex-5
-        relative
+       min-h-screen w-full flex-5 p-5
     `}
     >
       {children}

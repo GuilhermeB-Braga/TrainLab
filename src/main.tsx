@@ -5,6 +5,7 @@ import App from "./App.tsx";
 import { RouterProvider, createBrowserRouter } from "react-router-dom";
 import Workouts from "./pages/Workouts/index.tsx";
 import WorkoutDetails from "./pages/WorkoutDetails/index.tsx";
+import WorkoutForm from "./pages/WorkoutForm/index.tsx";
 
 const routes = createBrowserRouter([
   {
@@ -18,6 +19,10 @@ const routes = createBrowserRouter([
   {
     path: "/treinos/:id",
     element: <WorkoutDetails/>
+  },
+  {
+    path: "/treinos/create",
+    element: <WorkoutForm/>
   }
 ]);
 

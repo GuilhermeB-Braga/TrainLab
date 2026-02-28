@@ -2,8 +2,11 @@ import Button from "./components/Button";
 import Container from "./components/layout/Container";
 import Logo from "./components/layout/Logo";
 import { IoIosArrowForward } from "react-icons/io";
+import { useNavigate } from "react-router-dom";
 
 export default function App() {
+  const navigate = useNavigate()
+  
   return (
     <Container>
       <div className="flex flex-col gap-4 items-center">
@@ -15,6 +18,7 @@ export default function App() {
           text="Ver meus treinos"
           icon={IoIosArrowForward}
           otherStyles="mt-15"
+          onClick={() => navigate('/treinos')}
         />
       </div>
     </Container>

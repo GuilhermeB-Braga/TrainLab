@@ -1,13 +1,17 @@
 import type { Exercise } from "./Exercise";
 
-export interface Workout {
-  id: number;
+export interface WorkoutData {
   name: string;
-  type: string;
-  level: string;
-  totalExercises: number;
-  totalSets: number;
+  type: "STRENGTH" | "HYPERTROPHY" | "CARDIO" | "FUNCTIONAL" | "ENDURANCE";
+  level: "BEGGINER" | "INTERMEDIATE" | "ADVANCED";
+  totalExercises?: number;
+  totalSets?: number;
+  id?: number;
   description?: string;
   createdAt?: string;
-  exercises?: Exercise[]
+  exercises?: Exercise[];
+}
+
+export interface Statistic {
+  [key: string]: number
 }

@@ -22,6 +22,7 @@ export default function Button({
   reverse,
   disabled,
   otherStyles,
+  onClick
 }: ButtonProps) {
   const stylesMap = {
     default: "bg-primary hover:bg-primary-hover",
@@ -35,7 +36,7 @@ export default function Button({
   return (
     <button
       disabled={disabled}
-      onClick={() => (window.location.href = "/treinos")}
+      onClick={onClick}
       style={{ fontSize: textSize }}
       className={`
         cursor-pointer py-2.5 px-5
