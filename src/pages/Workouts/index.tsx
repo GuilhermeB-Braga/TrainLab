@@ -9,8 +9,8 @@ import { useNavigate } from "react-router-dom";
 import SessionTitle from "../../components/SessionTitle/index.js";
 
 export default function Workouts() {
-  const navigate = useNavigate()
-  
+  const navigate = useNavigate();
+
   return (
     <Container>
       <NavHeader />
@@ -18,9 +18,8 @@ export default function Workouts() {
       <StatsBox />
 
       <section className="mb-20">
+        <SessionTitle title="Treinos" />
 
-        <SessionTitle title="Treinos"/>
-        
         <WorkoutsList />
       </section>
 
@@ -33,7 +32,6 @@ export default function Workouts() {
           onClick={() => navigate("/treinos/create")}
         />
       </BottomWrapper>
-
     </Container>
   );
 }

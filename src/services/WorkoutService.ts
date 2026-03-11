@@ -16,13 +16,20 @@ export default class WorkoutService extends Service {
     return response.data;
   }
 
-  async getStats(): Promise<Statistic[]>{
-    const response = await this.axiosInstace.get('/workouts/stats')
-    return response.data
+  async getStats(): Promise<Statistic[]> {
+    const response = await this.axiosInstace.get("/workouts/stats");
+    return response.data;
   }
 
-  async postWorkout(workoutData: WorkoutData): Promise<void> {
-    return await this.axiosInstace.post('/workouts', workoutData)
+  async postWorkout(workoutData: WorkoutData) {
+    return await this.axiosInstace.post("/workouts", workoutData);
   }
-  
+
+  async putWorkout(workoutData: WorkoutData, id: number) {
+    return await this.axiosInstace.put(`/workouts/${id}`, workoutData);
+  }
+
+  async deleteWorkout(id: number) {
+    return await this.axiosInstace.delete(`/workouts/${id}`);
+  }
 }

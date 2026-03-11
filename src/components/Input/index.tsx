@@ -4,7 +4,7 @@ interface InputProps {
   inputId: string;
   name: string;
   label: string;
-  type: "text" | "number" | "textarea";
+  type: "text" | "number";
   value: string | number | undefined;
   placeholder?: string;
   onChange: (e: ChangeEvent<HTMLInputElement>) => void;
@@ -20,8 +20,15 @@ export default function Input({
   onChange,
 }: InputProps) {
   return (
-    <div className="flex flex-col gap-1.5">
-      <label className="cursor-pointer text-sm" htmlFor={inputId}>
+    <div
+      className="
+      group flex flex-col gap-1.5 rounded-2xl 
+    "
+    >
+      <label
+        className="group cursor-pointer text-sm text-text-main"
+        htmlFor={inputId}
+      >
         {label}:
       </label>
 
@@ -31,8 +38,10 @@ export default function Input({
         type={type}
         value={value}
         placeholder={placeholder}
-        className="border bg-bg-dark border-transparent rounded-xl px-2.5 py-1.5 font-light cursor-pointer"
         onChange={onChange}
+        className="
+          border border-transparent font-light cursor-pointer bg-bg-light focus:outline-none
+          rounded-[18px] placeholder:text-sm px-4 py-2.5 focus:border-primary"
       />
     </div>
   );

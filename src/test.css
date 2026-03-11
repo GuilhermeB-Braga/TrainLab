@@ -6,6 +6,6 @@ root {
     --text-main: hsl(0, 0%, 89%)  ;
     --text-muted: hsl(0, 0%, 69%)  ;
 
-  --color-secondary: hsl(86, 100%, 50%);
+  --color-secondary: hsl(61, 100%, 50%);
   --color-secondary-hover: hsl(263, 100%, 20%);
 }

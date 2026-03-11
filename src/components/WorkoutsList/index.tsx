@@ -3,7 +3,6 @@ import { useEffect, useState } from "react";
 import { type WorkoutData } from "../../Interfaces/Workout.js";
 import WorkoutService from "../../services/WorkoutService.js";
 import Chip from "../../components/Chip/index.js";
-import ListCardItem from "../ListCardItem/index.js";
 
 const workoutService = new WorkoutService();
 
@@ -28,9 +27,10 @@ export default function WorkoutsList() {
   return (
     <ul className="mt-7.5 flex flex-col gap-5">
       {workouts.map((workout, index) => (
-        <ListCardItem
+        <li
           key={index}
           onClick={() => navigate("/treinos/" + workout.id)}
+          className="bg-bg-dark p-5 rounded-2xl  cursor-pointer"
         >
           <h3 className="font-medium text-md">{workout.name}</h3>
 
@@ -42,7 +42,7 @@ export default function WorkoutsList() {
               {workout.totalExercises} exs - {workout.totalSets} sets
             </span>
           </div>
-        </ListCardItem>
+        </li>
       ))}
     </ul>
   );
